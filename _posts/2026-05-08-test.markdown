@@ -1,0 +1,9 @@
+---
+layout: post
+title: "はじめてのブログ投稿"
+date: 2026-05-08 17:00:00 +0900
+categories: tech
+tags: [jekyll, debian]
+author: joken0000
+---
+# はじめてのブログ投稿
